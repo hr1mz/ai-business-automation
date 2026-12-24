@@ -1,0 +1,8 @@
+secret
+.env*
+*.tfstate*
+.terraform/
+__pycache__/
+*.dump
+.git
+llm.key
